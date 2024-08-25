@@ -11,9 +11,9 @@ Example:
      - "command1"
      - "command2"
 4.In fact, the command is ready, but it does nothing :(
-5.Let's create our first team! But before that, remember the rules
 
 Rules:
 * The minimum command consists of one word
 * Each word is followed by a space. **NO, importantly NO double spaces or other characters, JUST a space**!
+* Every "incident" needs an "incident-executer"
 * Stay positive, and sometimes check the rules, because they can be updated!
