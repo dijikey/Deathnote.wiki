@@ -21,3 +21,15 @@ Therefore, our team will now look like this
         Incidents-execute:
           - "summon LIGHTNING"
 Ready! If we choose our incident, the player will be struck by lightning!
+
+Oops, the player does not die, especially for these cases, there is an function "setHealth"
+
+        Incidents-execute:
+          - "summon LIGHTNING setHealth value"
+This function gives the player a certain amount of health, to specify how much to restrain the player, you just need to write a number after this function
+
+An example again
+
+        Incidents-execute:
+          - "summon LIGHTNING setHealth 1"
+Ready, if this incident happens, then the player will be given one heart, and then he will be struck by lightning! And he will 100% die
