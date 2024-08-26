@@ -1,2 +1,1 @@
-Placeholder -> { }
-
+The plugin is updated regularly!
