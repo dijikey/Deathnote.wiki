@@ -1,4 +1,4 @@
-## EZ COMMAND
+## SIMPLE COMMAND
 The simplest command is "kill", it does not require anything.
 
 It will look something like this:
