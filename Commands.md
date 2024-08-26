@@ -1,4 +1,4 @@
-## All commands and its functions
+## Simple deathnote commands
 ### 1. kill
 This is a simple killing of a player. Does not accept anything
 
